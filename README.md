@@ -1,1 +1,0 @@
-# ruido_blanco
